@@ -7,4 +7,5 @@ void setup() {
 void loop() {
   blinkLed(500); // Parpadeo cada 500 ms
   delay(1);//comentario de prueba
+  delay(1);//comentario de prueba_2
 }
